@@ -5,9 +5,9 @@
 > An open-source research platform built for students and field biologists — aggregating biology's most powerful free tools and databases into one place, because knowledge shouldn't be scattered.
 
 [![Live Platform](https://img.shields.io/badge/Live-bio--nexus--teal.vercel.app-teal?style=flat-square)](https://bio-nexus-teal.vercel.app)
-[![Version](https://img.shields.io/badge/version-2.0.0-blue?style=flat-square)](https://github.com/Rohith-AM/bio-nexus)
+[![Version](https://img.shields.io/badge/version-2.0.0-blue?style=flat-square)](https://github.com/ZiyalORG/Bio-Nexus)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
-[![Open Source](https://img.shields.io/badge/open--source-always%20free-orange?style=flat-square)](https://github.com/Rohith-AM/bio-nexus)
+[![Open Source](https://img.shields.io/badge/open--source-always%20free-orange?style=flat-square)](https://github.com/ZiyalORG/Bio-Nexus)
 
 ---
 
@@ -73,7 +73,7 @@ https://bio-nexus-teal.vercel.app
 
 ### Run locally
 ```bash
-git clone https://github.com/Rohith-AM/bio-nexus.git
+git clone https://github.com/ZiyalORG/Bio-Nexus.git
 cd bio-nexus
 # Open index.html in your browser — no build step needed
 ```
@@ -156,7 +156,7 @@ Built by a biology student, for biology students — on a 2018 laptop, with zero
 GitHub: [@Rohith-AM](https://github.com/Rohith-AM)
 
 Also building:
-- [ZiBase](https://github.com/Rohith-AM/zibase) — Markdown tables as living databases (Obsidian plugin, live in community)
+- [ZiBase](https://github.com/ZiyalORG/ZiBase) — Markdown tables as living databases (Obsidian plugin, live in community)
 - [Vellum](https://github.com/Rohith-AM/vellum) — Obsidian theme (live in community)
 
 ---
